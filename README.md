@@ -6,7 +6,7 @@ Editor eviden foto dan video untuk guru, khusus untuk PASM dan PASR. Tambah anak
 
 ## Muat turun
 
-**[Muat turun KlipKu (APK)](https://github.com/hazrulazmi1990/klipku/releases/latest/download/KlipKu.apk)**
+**[Muat turun KlipKu (APK)](https://github.com/hazrulazmi1990/klipku/raw/main/KlipKu.apk)**
 
 Untuk telefon Android 10 dan ke atas.
 
