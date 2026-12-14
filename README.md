@@ -21,6 +21,10 @@ Untuk telefon Android 10 dan ke atas.
 - Percubaan percuma: 5 kali simpan.
 - Versi penuh: **RM10.99**, sekali bayar untuk satu telefon. Tekan **Beli RM10.99** dalam app untuk membayar melalui FPX (ToyyibPay). KlipKu aktif sendiri selepas bayaran berjaya.
 
+## Hubungi
+
+Soalan, bantuan atau tukar telefon: [Facebook KlipKu](https://www.facebook.com/profile.php?id=61597249754624)
+
 ---
 
 Dibangunkan oleh Cikgu Yoe.
