@@ -23,5 +23,5 @@ Untuk telefon Android 10 dan ke atas.
 
 ## Hubungi
 
-Soalan, bantuan atau tukar telefon: [Facebook KlipKu](https://www.facebook.com/profile.php?id=61597249754624)
+Soalan, bantuan atau tukar telefon: [Facebook KlipKu](https://www.facebook.com/profile.php?id=61597249754624) · [Instagram @klipku2026](https://www.instagram.com/klipku2026/)
 
