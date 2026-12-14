@@ -1,8 +1,8 @@
 # KlipKu
 
-Editor eviden foto dan video untuk guru, khusus untuk PASM dan PASR. Tambah anak panah nipis atau bulatan pada murid, potong dan gabung video, buat kolaj, dan simpan terus ke Galeri. Tiada iklan dan tiada tera air.
+Editor eviden foto dan video untuk guru, khusus untuk PASM dan PAPR. Tambah anak panah nipis atau bulatan pada murid, potong dan gabung video, buat kolaj, dan simpan terus ke Galeri. Tiada iklan dan tiada tera air.
 
-*A photo and video evidence editor for teachers (PASM and PASR). Add thin arrows or circles on pupils, trim and join videos, make collages, and save straight to the Gallery. No ads, no watermark.*
+*A photo and video evidence editor for teachers (PASM and PAPR). Add thin arrows or circles on pupils, trim and join videos, make collages, and save straight to the Gallery. No ads, no watermark.*
 
 ## Muat turun
 
