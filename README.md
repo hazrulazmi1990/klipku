@@ -25,6 +25,3 @@ Untuk telefon Android 10 dan ke atas.
 
 Soalan, bantuan atau tukar telefon: [Facebook KlipKu](https://www.facebook.com/profile.php?id=61597249754624)
 
----
-
-Dibangunkan oleh Cikgu Yoe.
