@@ -8,7 +8,11 @@ Editor eviden foto dan video untuk guru, khusus untuk PASM dan PAPR. Tambah anak
 
 **[Muat turun KlipKu (APK)](https://github.com/hazrulazmi1990/klipku/raw/main/KlipKu.apk)**
 
-Versi 1.2, untuk telefon Android 10 dan ke atas.
+Versi 1.2.1, untuk telefon Android 10 dan ke atas.
+
+## Dibaiki dalam versi 1.2.1
+
+- Menyeret Potong, bar kedudukan video, bucu Pangkas atau penanda dari tepi skrin tidak lagi menutup editor.
 
 ## Baharu dalam versi 1.2
 
