@@ -1,0 +1,20 @@
+# Pastikan pelayan KlipKu (Supabase percuma) tidak terjeda kerana tidak aktif.
+# Setiap 2 hari, buat satu semakan ringan yang membaca pangkalan data.
+name: Jaga pelayan KlipKu
+
+on:
+  schedule:
+    - cron: "17 1 */2 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Semak pelayan
+        run: |
+          curl -fsS --retry 3 --retry-delay 20 \
+            "https://xberdyavlxrvfpniwnsh.supabase.co/functions/v1/klipku/semak?peranti=00000000"
