@@ -1,14 +1,25 @@
 # KlipKu
 
-Editor eviden foto dan video untuk guru, khusus untuk PASM dan PAPR. Tambah anak panah nipis atau bulatan pada murid, potong dan gabung video, buat kolaj, dan simpan terus ke Galeri. Tiada iklan dan tiada tera air.
+Editor eviden foto dan video untuk guru, khusus untuk PASM dan PAPR. Tambah anak panah nipis atau bulatan pada murid, potong dan gabung video, buat kolaj, rakam soal jawab bersama foto, dan simpan terus ke Galeri. Tiada iklan dan tiada tera air.
 
-*A photo and video evidence editor for teachers (PASM and PAPR). Add thin arrows or circles on pupils, trim and join videos, make collages, and save straight to the Gallery. No ads, no watermark.*
+*A photo and video evidence editor for teachers (PASM and PAPR). Add thin arrows or circles on pupils, trim and join videos, make collages, record answers with a photo, and save straight to the Gallery. No ads, no watermark.*
 
 ## Muat turun
 
 **[Muat turun KlipKu (APK)](https://github.com/hazrulazmi1990/klipku/raw/main/KlipKu.apk)**
 
-Untuk telefon Android 10 dan ke atas.
+Versi 1.2, untuk telefon Android 10 dan ke atas.
+
+## Baharu dalam versi 1.2
+
+- **Foto + suara:** tanda murid pada foto, rakam soal jawab hingga 3 minit, dan simpan sebagai satu video MP4.
+- **Semak eviden:** tiga perkara untuk disemak sebelum simpan, dan nama fail daripada kod tanpa nama murid.
+- **Lokasi GPS** daripada video atau foto asal tidak dibawa ke dalam fail yang disimpan.
+- Kolaj, anak panah dan butang lebih mudah digunakan.
+
+## Kemas kini daripada versi lama
+
+Muat turun dan buka `KlipKu.apk`, kemudian sahkan kemas kini. **Jangan padam app lama.** Lesen anda kekal.
 
 ## Cara pasang
 
